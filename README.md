@@ -63,12 +63,10 @@ Through this project, I practised:
 
 ## 👩‍💻 Author
 
-**Samvedha V**
+**Tanishka Jangra**
 
 B.Sc. (Hons.) Data Science Student  
 K.R. Mangalam University
-
-GitHub: [samvedhav27-ux](https://github.com/samvedhav27-ux)
 
 ---
 
